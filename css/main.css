@@ -1,0 +1,257 @@
+body {
+  background-color: #cfc0f8;
+  font-family: "Shantell Sans";
+  color: #333333;
+  margin: 0;
+  padding: 0;
+}
+
+main {
+  max-width: 1400px; 
+  margin: 0 auto;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+h1 {
+  color: rgb(241, 10, 134);
+  text-align: center;
+  font-size: 40 px;
+  margin-top: 40px;
+  font-family: "Shantell Sans";
+  font-style: italic;
+  font-weight: 600;
+}
+
+h2 {
+  color: #4b75be;
+  text-align: center;
+  font-size: 24px;
+  font-family: "Shantell Sans";
+  font-style: italic;
+  font-weight: 500;
+  margin-top: 30px;
+}
+
+h3 {
+  color: #7762c0;
+  text-align: left;
+  font-size: 18px;
+  font-family: "Shantell Sans";
+  font-style: normal;
+  font-weight: 500;
+  margin-top: 20px;
+}
+
+h4 {
+  color: #ffffff;
+  text-align: center;
+  font-size: 14px;
+  font-family: "Shantell Sans";
+  font-style: normal;
+  font-weight: 500;
+  margin-top: 2px;
+}
+
+
+p {
+  color: #5a047c; 
+  font-size: 18px; 
+  text-align: left; 
+}
+
+table {
+    table-layout: fixed;
+  width: 100%;
+  margin: 30px auto;
+  border-collapse: collapse;
+  font-family: "Shantell Sans";
+  font-size: 16px;
+  text-align: center;
+  background-color: none;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+th, td {
+  padding: 12px 15px;
+  border: 1px solid #420b8a;
+}
+
+th {
+  background-color: #e5bef7;;
+  color: #651ea0;
+  font-weight: 600;
+}
+
+tr:hover {
+  background-color: #efe2ff;
+}
+
+.rozklad {
+  border-collapse: collapse;
+  width: 100%;
+  background: #dccef5;
+}
+
+.rozklad th,
+.rozklad td {
+  border: 1px solid #5e3b8b;
+  padding: 8px 10px;
+  vertical-align: middle;
+  text-align: center;
+}
+
+.rozklad th {
+  background-color: #ceb3ff;
+  color: #5a0080;
+  font-weight: 700;
+}
+
+.rozklad td div + div {
+  margin-top: 4px;
+  padding-top: 4px;
+  border-top: 1px solid rgba(0, 0, 0, 0.25);
+}
+
+header, .header{
+  background:#937bd4;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  position: sticky;
+  padding: 5px 0;
+}
+
+.wrapper{
+  margin: 0 auto;
+  padding: 0 20px;
+  box-sizing: border-box;
+  max-width: 1400px;
+}
+
+.header_wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  }
+
+.header_list-menu {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: flex-end;
+  gap: 40px;
+}
+
+.header_item {
+  margin: 0;
+}
+
+.header_link {
+  text-decoration: none;
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 20px;
+  transition: color 0.3s;
+}
+
+.header_link:hover {
+  color: #811ad6;
+}
+
+.site-footer {
+  background: #937bd4;
+  color: #fff;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  padding: 5px 0;
+}
+.footer-content h4 {
+  margin: 5px 0;
+}
+
+form {
+  background-color: #f5f0ff;
+  border: 1px solid #bfa8e8;
+  border-radius: 10px;
+  padding: 20px 25px;
+  max-width: 400px;
+  margin: 30px auto;
+  font-family: "Shantell Sans";
+  color: #333;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+  width: 100%;
+  padding: 8px 10px;
+  margin-top: 4px;
+  margin-bottom: 12px;
+  border: 1px solid #bfa8e8;
+  border-radius: 6px;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+input[type="radio"] {
+  margin-right: 6px;
+}
+
+textarea {
+  resize: vertical;
+}
+
+input[type="submit"] {
+  background-color: #673ab7;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 16px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+input[type="submit"]:hover {
+  background-color: #512da8;
+}
+
+.news {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  padding: 30px;
+}
+
+.card {
+  width: 260px;
+  background: #fff;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 10px;
+  text-align: center;
+}
+
+.card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.card h2 {
+  font-size: 18px;
+  color:  #673ab7;
+  margin: 10px 0;
+}
+
+.card p {
+  font-size: 14px;
+  color: #333;
+}
+
